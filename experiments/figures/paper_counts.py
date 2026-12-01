@@ -9,8 +9,8 @@ S50, S75 and S90 in the headline groups, and a win is a difference whose interva
 or two anchors are the ANC groups anchors-1 and anchors-2 with both reading counts.
 
 The curve facts read the balanced CDFs that experiments/figures/export_cdfs.py exported for the figures. Each is the
-level, or the gap in cm, at which one curve passes another, so the text that reads Fig. 3 and the CDF figures of the
-companion document says what the curves show. The unit facts give the anchors of the agent of Fig. 2, which Section IV-B
+level, or the gap in cm, at which one curve passes another, so the text that reads Fig. 2 and the CDF figures of the
+companion document says what the curves show. The unit facts give the anchors of the agent of Fig. 1, which Section IV-B
 names as its case of failed exchanges.
 
 Usage: paper_counts.py [--tables research/artifacts/solid/tables] [--curves research/artifacts/solid/figures/data]
@@ -25,7 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 DATASETS = ("bern", "tiers", "bregar", "idlab", "hymn", "aau")
 HEADLINE = {"AF": "every cell", "AAC": "every cell", "ANC": "headline, 3 or more anchors"}
-FIGURE_AGENT = 122  # the agent that Fig. 2 draws, plot_posterior.py --agent 122
+FIGURE_AGENT = 122  # the agent that Fig. 1 draws, plot_posterior.py --agent 122
 
 
 def rows(tables, dataset, name):
@@ -120,7 +120,7 @@ def curve_facts(folder):
 
 
 def posterior_unit(folder):
-    """The anchors of the agent that Fig. 2 shows, by horizontal true distance, with whether it heard each, failed with it,
+    """The anchors of the agent that Fig. 1 shows, by horizontal true distance, with whether it heard each, failed with it,
     or made no attempt because no agent of the scenario heard that anchor (Section IV-B)."""
     record = json.loads((folder / "posterior-illustration.json").read_text())
     anchors = {a[0]: a[1:3] for a in record["anchors"]}

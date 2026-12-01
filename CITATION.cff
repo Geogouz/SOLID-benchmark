@@ -9,10 +9,6 @@ authors:
     given-names: Dimitris
     orcid: "https://orcid.org/0000-0002-9423-2077"
     affiliation: University of Bern
-  - family-names: Di Maio
-    given-names: Antonio
-    orcid: "https://orcid.org/0000-0001-8495-8926"
-    affiliation: University of Bern
   - family-names: Braun
     given-names: Torsten
     orcid: "https://orcid.org/0000-0001-5968-7108"
@@ -25,7 +21,5 @@ preferred-citation:
   authors:
     - family-names: Xenakis
       given-names: Dimitris
-    - family-names: Di Maio
-      given-names: Antonio
     - family-names: Braun
       given-names: Torsten

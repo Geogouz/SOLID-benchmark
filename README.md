@@ -156,12 +156,12 @@ wrote, so move a builder's output aside before you build it again.
 | Result of the paper or its companion document | Script | Output |
 | --- | --- | --- |
 | Table II, balanced S75 and exclusive advantage share | `summary_table.py`, with the shares of `advantage_share.py` | `out/tables/summary-table.tex` |
-| Fig. 3, the CDFs of TWR-CLOUD, and Figs. S1 to S4, those of HYMN and AAU, TIERS, Bregar and IDLab | `export_cdfs.py`, then `plot_cdfs.py` | `bern-cdfs.pdf` and `annex-*-cdfs.pdf` in `research/artifacts/solid/figures` |
+| Fig. 2, the CDFs of TWR-CLOUD, and Figs. S1 to S4, those of HYMN and AAU, TIERS, Bregar and IDLab | `export_cdfs.py`, then `plot_cdfs.py` | `bern-cdfs.pdf` and `annex-*-cdfs.pdf` in `research/artifacts/solid/figures` |
 | Table III, the fitted link parameters of each site | `fit_table.py`, from the shipped fits | `out/tables/fit-table.tex` |
 | Tables S-IV to S-XVI, the full results and the ranged pairs | `full_tables.py`, then `gen_tables.py` | `out/tables/full-tables.tex` and `out/tables/s3-tables.tex` |
 | Table S-XVII, the ablation | `research/solid/ablation.py table` | `out/ablation/` |
 | Table S-XIX, the solves that stayed at their start | `anchor_starts.py --table` | `out/tables/s5-stays-table.tex` |
-| Fig. 2, the posterior of one TWR-CLOUD agent, and Table S-II | `baselines_bern_training.py --freeze-only` writes the archive of the first held scan, then `posterior_illustration/run_illustration.sh` (Linux only) and `plot_posterior.py --agent 122` | `research/artifacts/solid/figures/posterior.pdf` and the record `posterior-illustration.json` |
+| Fig. 1, the posterior of one TWR-CLOUD agent, and Table S-II | `baselines_bern_training.py --freeze-only` writes the archive of the first held scan, then `posterior_illustration/run_illustration.sh` (Linux only) and `plot_posterior.py --agent 122` | `research/artifacts/solid/figures/posterior.pdf` and the record `posterior-illustration.json` |
 | Fig. S5, the time of one solve on TWR-CLOUD | the timing stage | `research/artifacts/solid/figures/speed.pdf` |
 | Fig. S6, the block likelihood of the TWR-CLOUD link of Section I | `scene_link.py`, then `scene_curve.py --plot` | `research/artifacts/solid/figures/scene-link.pdf` |
 | The counts that the text prints | `paper_counts.py`, `anchor_starts.py`, `anchor_sides.py`, `idlab_two_anchors.py` and `tiers_line.py` | `paper-counts.json`, `anchor-starts.json`, `anchor-sides.json`, `idlab-two-anchors.json` and `tiers-line.json` in `research/artifacts/solid/figures/data` |
@@ -170,14 +170,14 @@ wrote, so move a builder's output aside before you build it again.
 | Tables S-I and S-III, the settings and multipliers of each site and the fixed settings of SOLID | the shipped fits and profiles in `research/artifacts/solid`, and `research/solid/method_constants.py` | |
 
 The scripts without a folder are in `experiments/figures`. Numbers with the prefix S belong to the companion document.
-Table I and Fig. 1 hold no computed result. The record of
-Fig. 2 holds training scenario 10024 of the first held scan with ten readings and iteration 1, and `paper_counts.py` reads it as
-well, so the counts follow Fig. 2 at the end of the tables stage.
+Table I holds no computed result. The record of
+Fig. 1 holds training scenario 10024 of the first held scan with ten readings and iteration 1, and `paper_counts.py` reads it as
+well, so the counts follow Fig. 1 at the end of the tables stage.
 
 ## Licence and citation
 
 The code is under the MIT licence of `LICENSE`. It contains no third-party code, and the baselines are our
 implementations from their published papers. The datasets keep their own licences, listed above. If you use this
-repository, please cite the paper as `CITATION.cff` gives it, D. Xenakis, A. Di Maio and T. Braun, "SOLID: Spatial
+repository, please cite the paper as `CITATION.cff` gives it, D. Xenakis and T. Braun, "SOLID: Spatial
 Optimization With Likelihood-Informed Distance Geometry for Range-Based Positioning", IEEE Journal of Indoor and
 Seamless Positioning and Navigation, in preparation.

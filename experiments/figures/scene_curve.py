@@ -2,13 +2,13 @@
 
 The link joins agent 85 and anchor 80 in scenario 603054 of the sixth training scan of TWR-CLOUD (scene-link.json):
 ten readings that agree within 2 cm and lie about 36 cm above the true distance. This script evaluates its block
-likelihood, equations (packet), (shift) and (block) of Section IV-A, at the fitted link parameters of TWR-CLOUD (the
-anchor-only profile that Table III prints, the same in every mode), with the core scale of each reading the fitted
-kappa times its reported scale, by quadrature over the shifted distance v = d + w on a grid of 0.002 cm. It records the
-log block likelihood relative to its peak over a range of distances, with its values at the true distance and at the
-distance as far above the median reading as the true distance lies below it. It evaluates the paper's equations
-directly, independently of the tables that the method builds (S-I-B checks those against such quadratures), and it
-fits nothing.
+likelihood, equations (packet) and (block) of Section IV-A and (shift) of S-I-B, at the fitted link parameters of
+TWR-CLOUD (the anchor-only profile that Table III prints, the same in every mode), with the core scale of each reading
+the fitted kappa times its reported scale, by quadrature over the shifted distance v = d + w on a grid of 0.002 cm. It
+records the log block likelihood relative to its peak over a range of distances, with its values at the true distance
+and at the distance as far above the median reading as the true distance lies below it. It evaluates these equations
+directly, independently of the tables that the method builds (S-I-B checks those against such quadratures), and it fits
+nothing.
 
 Usage: scene_curve.py [--scene research/artifacts/solid/figures/data/scene-link.json]
                       [--out research/artifacts/solid/figures/data/scene-curve.json] [--plot DIR]

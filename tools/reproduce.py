@@ -19,7 +19,7 @@ Stages, in their order:
 Without --stage the driver runs build, data, runs and tables, and without --dataset all six datasets. The commands that
 read several datasets run only when all of them are selected: the checks of the deployment settings and profiles of HYMN
 and AAU need both datasets, the ablation the four datasets of its table, and the check of every profile and the paper's
-tables, figures and counts all six. The timing and Fig. 2 need Linux.
+tables, figures and counts all six. The timing and Fig. 1 need Linux.
 
 Usage:
     python tools/reproduce.py [--dataset NAME ...] [--stage NAME ...] [--workers N] [--dry-run]
@@ -207,7 +207,7 @@ def tables(datasets, workers):
                         "--table", f"{TEX}/s5-stays-table.tex"),
                      py("experiments/figures/anchor_sides.py", "--out", f"{CURVES}/anchor-sides.json"),
                      py("experiments/figures/well_linked.py", "--out", f"{CURVES}/well-linked.json"),
-                     # Fig. 2 shows agent 122 of scenario 10024 of the first held scan's fold archive, which
+                     # Fig. 1 shows agent 122 of scenario 10024 of the first held scan's fold archive, which
                      # baselines_bern_training.py writes, and the counts read its record
                      py("research/solid/baselines_bern_training.py", "--freeze-only"),
                      ["mkdir", "-p", "work/tmp"],
